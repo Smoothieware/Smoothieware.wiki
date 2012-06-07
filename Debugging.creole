@@ -23,3 +23,31 @@ GDB should have been installed along with the GCC compiler and other GNU tools u
 {{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote /dev/tty.usbmodem412"}}}
 === Linux
 {{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote /dev/ttyACM0"}}}
+
+== GDB Commands
+=== Basic commands of interest
+{{{bt}}}Dump a stack back trace showing the call graph which generated the debug stop.\\
+{{{list}}}Lists the source code around the line on which the program stopped.\\
+
+=== Gathering information to send for analysis
+It can be useful to execute these following commands and send the results along with the main.elf for the binary which caused the problem to another member of the Smoothie community for analysis.
+\\{{{set pagination off}}}
+\\{{{bt}}}
+\\{{{list}}}
+\\{{{disass}}}
+\\{{{set var $ptr=$sp}}}
+\\{{{while $ptr < 0x10008000}}}
+\\{{{x/4wa $ptr}}}
+\\{{{set var $ptr+=16}}}
+\\{{{end}}}
+\\{{{info registers}}}
+\\{{{set pagination on}}}
+
+What is all of that doing?
+* Turn pagination off so that you don't have to keep pressing Enter to continue the text as it spews to the debug console.
+* Get a stack back trace.  In optimized code, this will often give reasonable results for the first line, but as you go further up the stack, all bets are off.  It is for this reason, that I issue many of the subsequent commands to glean as much information as possible about the state of the device.
+* List the source code around the line where the debug event occurred.
+* Disassemble the function in which the crash occurred.
+* Then a debugger variable is used to enter a loop within the debugger itself to dump the stack 4 words at a time from the current stack location to the end of the stack, which is at 0x10008000 on the LPC1768.
+* Dump the CPU registers.
+* Turn pagination back on which is more friendly for interactive debugging.

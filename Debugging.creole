@@ -1,0 +1,25 @@
+== Overview
+Smoothie contains the Monitor for Remote Inspection, MRI, a debug monitor for the NXP LPC1768 device.  This monitor allows the GNU Debugger, GDB, to be connected to the device when a hard fault occurs.  It can also be configured to break on start and then used to step through any desired Smoothie source code but this isn't the default configuration in the Smoothie project where it is primarily used for crash analysis.
+
+== Indication of Crash
+When Smoothie crashes and MRI takes over control of the device, you will see this text dumped to the serial console:
+{{{$T0b0c:20430010;0d:e07c0010;0e:a1960000;0f:58410010;#da}}}
+
+This line is MRI attempting to tell GDB that Smoothie has stopped for some reason.  If an unexpected exception was thrown to cause the crash then you will see something like this before the $T packet.
+\\{{{**Hard Fault**}}}
+\\{{{Status Register: 0x40000000}}}
+\\{{{Forced}}}                       
+\\{{{**Bus Fault**}}}         
+\\{{{Status Register: 0x04}}}
+\\{{{Imprecise Data Access}}}
+
+//Maybe in the future, I could add some more details about what this text means in addition to just saying it means to connect GDB :) //
+
+== Connecting GDB
+GDB should have been installed along with the GCC compiler and other GNU tools used to build the Smoothie source code.  From a Terminal or Command Prompt that is able to build Smoothie, you should be able to set the current directory to the root of the Smoothie project which contains main.bin, main.elf, etc and run one of the following commands to launch GDB.  The main difference between the OS's is the type of name used for the serial port.  You should use the same serial port name and baud rate when launching GDB as you used for the Terminal application in which you saw the $T packet.  **Please note:** You must first disconnect the terminal application from Smoothie before attempting to connect GDB.
+=== Windows
+{{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote com1"}}}
+=== OS X
+{{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote /dev/tty.usbmodem412"}}}
+=== Linux
+{{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote /dev/ttyACM0"}}}

@@ -8,3 +8,5 @@ Then simply do :
 make clean
 make
 make flash
+
+Need to debug a crash: [Debugging Smoothie](Debugging)

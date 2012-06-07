@@ -7,4 +7,4 @@ Then simply do :
 
 `make clean all flash` 
 
-Need to debug a crash: [Debugging Smoothie](Debugging)
+Need to debug a crash: [Debugging Smoothie](wiki/Debugging)

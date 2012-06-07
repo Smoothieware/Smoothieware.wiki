@@ -3,10 +3,8 @@ Smoothie is a free, opensource, high performance G-code interpreter and CNC cont
 Documentation can be found here : http://smoothieware.org/
 
 You need the CodeSourcery toolchain to compile.
-Then simply do : 
+Then simply do :
 
-make clean
-make
-make flash
+`make clean all flash` 
 
 Need to debug a crash: [Debugging Smoothie](Debugging)

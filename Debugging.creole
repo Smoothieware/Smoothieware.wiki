@@ -19,10 +19,8 @@ This line is MRI attempting to tell GDB that Smoothie has stopped for some reaso
 GDB should have been installed along with the GCC compiler and other GNU tools used to build the Smoothie source code.  From a Terminal or Command Prompt that is able to build Smoothie, you should be able to set the current directory to the root of the Smoothie project which contains main.bin, main.elf, etc and run one of the following commands to launch GDB.  The main difference between the OS's is the type of name used for the serial port.  You should use the same serial port name and baud rate when launching GDB as you used for the Terminal application in which you saw the $T packet.  **Please note:** You must first disconnect the terminal application from Smoothie before attempting to connect GDB.
 === Windows
 {{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote com1"}}}
-=== OS X
+=== OS X and Linux
 {{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote /dev/tty.usbmodem412"}}}
-=== Linux
-{{{arm-none-eabi-gdb main.elf --baud 115200 -ex "set target-charset ASCII" -ex "set remotelogfile mri.log" -ex "target remote /dev/ttyACM0"}}}
 
 == GDB Commands
 A copy of gdb.pdf should have been installed when you installed the GNU tools used to build Smoothie.  "Chapter 1 - A Sample GDB Session" of this manual provides an overview of the most useful GDB commands.  Here are some of the commands we have found most useful.

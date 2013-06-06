@@ -4,6 +4,8 @@
  * Requires the Actuator Abstraction, will allow the most elegant hbot solution (normal endstops will 'just work')
 * Continuous Accel
 * Panels, lcd
+ * Needs ability to get printer status
+ * We need to figure out menu system
 * Fix deaccel glitches once and for all
 * 5-axis board proto
  * On order! Yay!

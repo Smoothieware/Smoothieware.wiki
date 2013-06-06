@@ -15,9 +15,13 @@ Smoothie Todo List:
 * Config Refactor
  * Talk to Arthur or Triffid for more info
 * FlashConfig, use a block at end of rom like eeprom
- * Logxen has started this in http://github.com/logxen/Smoothie/tree/flashconfig
+ * Logxen has a branch that doesn't work started here http://github.com/logxen/Smoothie/tree/flashconfig
+* Ethernet Support
+ * Not assigned... anyone is free to get an http server running however is easiest :)
+ * We currently plan to use the SimpleCortex library, this tutorial may help get you started http://www.brc-electronics.nl/ethernet
+ * For extra credit host Octoprint on the http server :D
 * Analog Switch
- * Assigned to Logxen
+ * Todo by Logxen
 * Queue refactor
 
 Outstanding Issues:

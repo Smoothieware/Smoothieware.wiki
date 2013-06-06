@@ -1,3 +1,6 @@
+We encourage contributions and love to see new ideas! If you would like to help out with any of these projects the best thing to do is to join our irc channel #smoothieware on irc.freenode.net but we should also have a developer's mailing list running soon as well.
+
+Smoothie Todo List:
 * Actuator Abstraction
  * Todo by Arthur, requires moving accel out of Stepper and into StepTicker first
 * Actuator Muxing
@@ -9,14 +12,20 @@
  * Not assigned... talk to Arthur for guidance
  * Needs ability to get printer status
  * We need to figure out menu system
-* Fix deaccel glitches once and for all
-* 5-axis board proto
- * On order! Yay!
 * Config Refactor
  * Talk to Arthur or Triffid for more info
 * FlashConfig, use a block at end of rom like eeprom
  * Logxen has started this in http://github.com/logxen/Smoothie/tree/flashconfig
 * Analog Switch
  * Assigned to Logxen
-* Synchronized 6-axis support
 * Queue refactor
+
+Outstanding Issues:
+* Fix deaccel glitches once and for all
+* PID system, esp. autotune
+
+Things to do for the future:
+* 5-axis board proto
+ * On order! Yay!
+* Synchronized 6-axis support
+* LPC43xx Port

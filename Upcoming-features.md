@@ -12,6 +12,7 @@ Smoothie Todo List:
 * Panels, lcd
  * Not assigned... talk to Arthur for guidance
  * Needs ability to get printer status
+  * Event system for querying printer status assigned to Wolfmanjm
  * We need to figure out menu system
 * Config Refactor
  * Talk to Arthur or Triffid for more info
@@ -19,10 +20,11 @@ Smoothie Todo List:
  * Logxen has a branch that doesn't work started here http://github.com/logxen/Smoothie/tree/flashconfig
 * Ethernet Support
  * Not assigned... anyone is free to get an http server running however is easiest :)
- * We currently plan to use the SimpleCortex library, this tutorial may help get you started http://www.brc-electronics.nl/ethernet
+ * We currently plan to use the SimpleCortex library, this tutorial may help get you started: http://www.brc-electronics.nl/ethernet
  * For extra credit host Octoprint on the http server :D
 * Analog Switch
  * Todo by Logxen
+ * basic plan here: https://gist.github.com/logxen/5690504
 * Queue refactor
 
 Outstanding Issues:
@@ -31,6 +33,10 @@ Outstanding Issues:
 
 Things to do for the future:
 * 5-axis board proto
- * On order! Yay!
+ * Proto PCBs are on order! Yay! \o/
 * Synchronized 6-axis support
+ * Need to choose between:
+  * synchronizing two 3-axis cores
+  * implementing a 6-axis core
+  * implementing an n-axis core
 * LPC43xx Port

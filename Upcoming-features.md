@@ -2,7 +2,8 @@ We encourage contributions and love to see new ideas! If you would like to help 
 
 Smoothie Todo List:
 * Actuator Abstraction
- * Todo by Arthur, requires moving accel out of Stepper and into StepTicker first
+ * Todo by Arthur
+ * Requires moving accel out of Stepper and into StepTicker first
 * Actuator Muxing
  * Todo by Logxen
  * Requires the Actuator Abstraction, will allow the most elegant hbot solution (normal endstops will 'just work')

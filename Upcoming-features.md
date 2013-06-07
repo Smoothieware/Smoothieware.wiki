@@ -42,3 +42,6 @@ Things to do for the future:
   * implementing a 6-axis core
   * implementing an n-axis core
 * LPC43xx Port
+ * Todo by ceterumnet, lots of help is needed though!
+ * Anyone wanting to jump in early and work on getting this chip off the ground should check this link for a cheap dev board: http://www.micromint.com/component/content/article/39/196-bambino200.html
+ * Our own awesome LPC433x dev board which will serve as the core of future Smoothieboards is in the works by Logxen... more info to come soon! :)

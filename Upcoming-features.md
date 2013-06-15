@@ -40,7 +40,7 @@ Outstanding Issues:
 
 Things to do for the future:
 * 5-axis board proto
- * Proto PCBs are on order! Yay! \o/
+ * Proto PCBs are on order! Yay! \o/ *update* They are now in the mail! :)
 * Synchronized 6-axis support
  * Need to choose between:
   * synchronizing two 3-axis cores

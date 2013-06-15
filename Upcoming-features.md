@@ -24,10 +24,15 @@ Smoothie Todo List:
  * Not assigned... anyone is free to get an http server running however is easiest :)
  * We currently plan to use the SimpleCortex library, this tutorial may help get you started: http://www.brc-electronics.nl/ethernet
  * For extra credit host Octoprint on the http server :D
+* Laser Engrave
+ * Todo by Logxen
+ * old non-working branch for reference (mostly works for very small engraves less than a block but fails at the block changeover :P) https://github.com/logxen/Smoothie/tree/laser_engrave
+ * Requires Queue Refactor
 * Analog Switch
  * Todo by Logxen
  * basic plan here: https://gist.github.com/logxen/5690504
-* Queue refactor
+* Queue Refactor
+ * Todo by Arthur and Triffid
 
 Outstanding Issues:
 * Fix deaccel glitches once and for all

@@ -1,3 +1,0 @@
-The current build binary can be found here... It will try to keep up to date with any changes on edge...
-
-[Current edge binary](https://www.dropbox.com/s/gf21179koiqj8nu/main.bin)

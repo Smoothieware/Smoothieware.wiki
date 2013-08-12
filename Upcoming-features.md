@@ -9,10 +9,10 @@ Smoothie Todo List:
  * Requires the Actuator Abstraction, will allow the most elegant hbot solution (normal endstops will 'just work')
 * Continuous Accel
  * Todo by Arthur
-* Public State System
+* Public State System - Done
  * Todo by Wolfmanjm
  * Event system for internally querying printer status, i.e. all inter-module communication
-* Panels, lcd
+* Panels, lcd - Done
  * Not assigned... talk to Arthur for guidance
  * Requires Public State System
  * We need to figure out menu system

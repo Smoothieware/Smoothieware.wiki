@@ -2,6 +2,8 @@ Smoothie is a free, opensource, high performance G-code interpreter and CNC cont
 
 Documentation can be found here : http://smoothieware.org/
 
+Current Pre built binary of edge build: [Binary](wiki/Binaries)
+
 You need the CodeSourcery toolchain to compile.
 Then simply do :
 

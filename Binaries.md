@@ -1,3 +1,4 @@
-The current build binary can be found here... It will try to keep up to date with any changes on edge...
+The current build binary can be found here... 
+[Current edge binary](http://builds.smoothieware.org/Smoothie-edge.bin)
 
-[Current edge binary](http://smoothieware.org/local--files/getting-smoothie/firmware.bin)
+or at http://builds.smoothieware.org/

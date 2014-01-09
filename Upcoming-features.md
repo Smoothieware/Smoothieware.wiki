@@ -9,21 +9,13 @@ Smoothie Todo List:
  * Requires the Actuator Abstraction, will allow the most elegant hbot solution (normal endstops will 'just work')
 * Continuous Accel
  * Todo by Arthur
-* Public State System - Done
- * Todo by Wolfmanjm
- * Event system for internally querying printer status, i.e. all inter-module communication
-* Panels, lcd - Done
- * Not assigned... talk to Arthur for guidance
- * Requires Public State System
- * We need to figure out menu system
 * Config Refactor
  * Talk to Arthur or Triffid for more info
 * FlashConfig, use a block at end of rom like eeprom
  * Logxen has a branch that doesn't work started here http://github.com/logxen/Smoothie/tree/flashconfig
-* Ethernet Support
- * Not assigned... anyone is free to get an http server running however is easiest :)
- * We currently plan to use the SimpleCortex library, this tutorial may help get you started: http://www.brc-electronics.nl/ethernet
- * For extra credit host Octoprint on the http server :D
+ * There is a set of M5xx commands now that write a config-override file to sdcard, and works quite well
+* Ethernet Support - Done
+ * Not assigned... Nice Web control page is needed
 * Laser Engrave
  * Todo by Logxen
  * old non-working branch for reference (mostly works for very small engraves less than a block but fails at the block changeover :P) https://github.com/logxen/Smoothie/tree/laser_engrave
@@ -36,7 +28,6 @@ Smoothie Todo List:
 
 Outstanding Issues:
 * Fix deaccel glitches once and for all
-* PID system, esp. autotune
 
 Things to do for the future:
 * 5-axis board proto

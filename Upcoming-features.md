@@ -25,6 +25,12 @@ Smoothie Todo List:
  * basic plan here: https://gist.github.com/logxen/5690504
 * Queue Refactor
  * Todo by Arthur and Triffid
+* Arm solution chain
+ * Todo by Arthur and Triffid
+ * Instead of having a single arm solution, allow for a chain of them. Would hold all things that change coordinates, including Z transform matrices.
+* Power central
+ * Todo by Arthur
+ * Synchronized and distributed on/off for mosfets allowing for more constant power usage.
 
 Outstanding Issues:
 * Fix deaccel glitches once and for all

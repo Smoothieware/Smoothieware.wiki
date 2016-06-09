@@ -1,4 +1,4 @@
-This information is out of date. Please use the smoothieware wiki instead... http://smoothieware.org/
+**This information is out of date. Please use the smoothieware wiki instead...** http://smoothieware.org/
 
 Rest left here for history buffs ;)
 
